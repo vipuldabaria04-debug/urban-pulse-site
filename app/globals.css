@@ -1,0 +1,19 @@
+@import "tailwindcss";
+html { background: #ab8e76; }
+body { font-family: var(--font-sans), system-ui, sans-serif; color: #25201e; background: linear-gradient(116deg,rgba(73,48,37,.35),transparent 43%,rgba(162,101,63,.24) 76%),linear-gradient(0deg,rgba(53,33,25,.34),transparent 58%),#ab8e76; background-attachment: fixed; overflow-x: hidden; margin: 0; }
+.serif { font-family: var(--font-serif), Georgia, serif; font-weight: 400; }
+.sans { font-family: var(--font-sans), system-ui, sans-serif; letter-spacing: -0.03em; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* ── Inside the technology (3D exploded view) ── */
+.up-root { font-family: var(--font-sans), system-ui, sans-serif; --up-fg: #fff6e9; --up-dim: rgba(255, 246, 233, 0.62); }
+.up-root .up-title h2 { font-weight: 600; letter-spacing: -0.03em; font-size: clamp(24px, 3.2vw, 44px); line-height: 1.05; }
+.up-root .up-title p { max-width: 44ch; margin-top: 10px; line-height: 1.5; font-size: clamp(12px, 1.05vw, 14px); }
+.up-root .up-label { border-bottom-color: color-mix(in srgb, var(--up-accent) 45%, transparent); }
+.up-root .up-stage-readout__n { letter-spacing: 0.2em; }
+.up-root .up-cue { bottom: clamp(32px, 6vh, 56px); }
+@media (max-width: 719px) {
+  .up-root .up-label { border-color: color-mix(in srgb, var(--up-accent) 55%, transparent); }
+  .up-root .up-legend { bottom: 112px; }
+  .up-root .up-stage-readout { bottom: 76px; }
+}
